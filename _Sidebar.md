@@ -1,2 +1,2 @@
 # Virtual Machines
-* [Podman][podman-vm]
+* [Podman][podman vm]
