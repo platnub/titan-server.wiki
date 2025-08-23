@@ -1,6 +1,6 @@
 Create a Podman VM using:
 
-**Advanced configuration is highly recommended**
+_Advanced configuration is highly recommended_
 ```shell
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/platnub/titan-server/refs/heads/main/virtual-machines/podman.sh)"
 ```
