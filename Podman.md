@@ -6,11 +6,14 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/platnub/titan-server/ref
 * Creates a VM
 * Installs Ubuntu
 * Set Hostname
+* Creates user Podman with sudo password set during advanced setup (default: changeme)
+* Locks default root user
 * Installs Podman
 * Installs Podman-compose
 * Make Podman containers rootless
-* Creates user Podman with sudo password set during advanced setup (default: changeme)
-* Locks default root user
+* Copy Podman registries.conf into Podman user home
+* Add docker.io to registries.conf
+* Enable Podman linger
 * Installs SSH
 * Installs Fail2ban
 * Sets SSH port
