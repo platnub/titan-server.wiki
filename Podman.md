@@ -6,6 +6,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/platnub/titan-server/ref
 * Creates a VM
 * Installs Ubuntu
 * Set Hostname
+* Enable and configure firewall
 * Creates user Podman with sudo password set during advanced setup (default: changeme)
 * Locks default root user
 * Installs Podman
