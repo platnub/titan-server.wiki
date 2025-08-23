@@ -1,1 +1,1 @@
-Welcome to the titan-server wiki!
+[[Virtual Machines]] - Proxmox virtual machine deployment scripts
