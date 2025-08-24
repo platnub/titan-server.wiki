@@ -1,15 +1,14 @@
-Run the Podman Helper Script:
+# Run the Podman Helper Script:
 ```shell
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/platnub/titan-server/refs/heads/main/podman/helper-script.sh)"
 ```
 
-Purpose
+# Purpose
 - Manage Podman containers stored under /home/podman/containers.
 - Each container gets a directory with: compose.yaml, .env, appdata/, logs/, secrets/.
 - Handles permissions/ownership for rootless Podman and sets a root-mapped uid (rootless_user) based on the container user abc.
 
-Menu options
-
+# Menu options
 1. List all containers
     - Runs podman ps -a to show all containers.
 
@@ -46,7 +45,7 @@ Menu options
     - Optional double-confirm deletion of ALL data under /home/podman/containers/<name>; if confirmed, deletes the directory.
     - Prints success.
 
-Key behaviors and files
+# Key behaviors and files
     - Base directory: /home/podman/containers.
     - Permissions:
       - container dir: 700
