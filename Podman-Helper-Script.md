@@ -46,12 +46,12 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/platnub/titan-server/ref
     - Prints success.
 
 # Key behaviors and files
-    - Base directory: /home/podman/containers.
+    - Base directory: /home/podman/containers
     - Permissions:
       - container dir: 700
-      - appdata/: 700
-      - logs/: 700
-      - secrets/: 400
+      - appdata: 700
+      - logs: 700
+      - secrets: 400
       - compose.yaml: 400
       - .env: 400
       - Ownership changed to user/group podman; appdata/ also chowned inside user namespace to rootless_user if set.
