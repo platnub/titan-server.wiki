@@ -1,3 +1,4 @@
 - [[Virtual Machines]]
-  - [[Podman]]
+  - [[Podman VM]]
+- [[Podman]]
   - [[Podman Helper Script]]
