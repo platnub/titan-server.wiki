@@ -11,14 +11,14 @@ Purpose
 Menu options
 
 1. List all containers
-- Runs podman ps -a to show all containers.
+  - Runs podman ps -a to show all containers.
 
 2. Start a container
-- Applies directory permissions and ownership; if .env has rootless_user, chowns appdata via podman unshare.
-- Starts the named container: podman start <name>.
-- Waits up to ~120s for the container to reach running (and healthy if a healthcheck exists). If it fails, prints logs, restarts once, and waits again.
-- On success, updates .env with rootless_user using host uid of user abc: podman top <name> user huser.
-- Prints success.
+  - Applies directory permissions and ownership; if .env has rootless_user, chowns appdata via podman unshare.
+  - Starts the named container: podman start <name>.
+  - Waits up to ~120s for the container to reach running (and healthy if a healthcheck exists). If it fails, prints logs, restarts once, and waits again.
+  - On success, updates .env with rootless_user using host uid of user abc: podman top <name> user huser.
+  - Prints success.
 
 3. Stop a container
 - Updates .env rootless_user (same detection as above) when invoked via menu option 3.
